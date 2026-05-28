@@ -70,23 +70,25 @@ header {
     input::placeholder{
         color:var(--content-tertiary)
     }
+
+    button{
+        background: var(--color-brand);
+        font-weight: 600;
+        color: var(--always-white);
+    }
+    
+    button:hover{
+        background: var(--color-brand-hover);
+        transition: backgound .4s;
+    }
+    
 }
 
-button{
-    background: var(--color-brand);
-    font-weight: 600;
-    color: var(--always-white);
-}
-
-button:hover{
-    background: var(--color-brand-hover);
-    transition: backgound .4s;
-}
 
 .itens {
     margin-top: 4rem;
 
-    .tem {
+    .item {
         background: var(--always-white);
         margin-bottom: 1.2rem;
         border-radius: 1.2rem;
